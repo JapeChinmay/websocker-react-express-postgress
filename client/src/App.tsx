@@ -21,7 +21,7 @@ function App() {
     };
 
     ws.onmessage = (event: MessageEvent) => {
-      const parsed: Message = JSON.parse(event.data); // ✅ FIXED
+      const parsed: Message = JSON.parse(event.data); 
       setChat((prev) => [...prev, parsed]);
     };
 
@@ -48,7 +48,7 @@ function App() {
       time: new Date().toLocaleTimeString(),
     };
 
-    socket.send(JSON.stringify(msg)); // ✅ FIXED
+    socket.send(JSON.stringify(msg)); 
     setMessage("");
   };
 
